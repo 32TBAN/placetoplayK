@@ -1,0 +1,28 @@
+spring:
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 5GB
+      max-request-size: 5GB
+  application:
+    name: prueba
+
+server:
+  port: 8081
+  tomcat:
+    max-swallow-size: -1
+
+pruebas:
+  datasource:
+    pruebas:
+      url: jdbc:mariadb://10.10.1.25:3306/sisgad_mad
+      username: test
+      password: Test2024.
+      driver-class-name: org.mariadb.jdbc.Driver
+
+placetopay:
+  login: 694118fcb4e3d02f2c908f3823d3c6b9
+  secretKey: 7V8eqo314048cgZt
+  trankey: ABC123example456trankey+789abc012def3456ABC=
+  baseUrl: https://checkout-test.placetopay.ec
+
